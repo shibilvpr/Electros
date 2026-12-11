@@ -1,0 +1,600 @@
+/* ── TECHIO ABOUT PAGE STYLES ───────────────────────────────── */
+
+.aboutPage {
+    width: 100%;
+    background-color: #F6F5F3;
+    color: #141414;
+    overflow-x: clip;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* ── SHARED EYEBROW & TYPOGRAPHY ────────────────────────────── */
+.eyebrowRow {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 0.85rem;
+}
+
+.eyebrowCentered {
+    justify-content: center;
+}
+
+.eyebrowDash {
+    width: 24px;
+    height: 2px;
+    border-radius: 99px;
+    background-color: #C5A059;
+    display: inline-block;
+}
+
+.eyebrowText {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #5E5B55;
+    letter-spacing: 0.04em;
+}
+
+.eyebrowDashGold {
+    width: 24px;
+    height: 2px;
+    border-radius: 99px;
+    background-color: #E0B45A;
+    display: inline-block;
+}
+
+.eyebrowTextGold {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: #E0B45A;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.sectionHeading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(1.75rem, 3vw, 2.35rem);
+    font-weight: 800;
+    color: #141414;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+    margin-bottom: 1.1rem;
+}
+
+.sectionBody {
+    font-size: 0.96rem;
+    color: #5C5A55;
+    line-height: 1.72;
+    margin-bottom: 1.75rem;
+    max-width: 490px;
+}
+
+.goldText {
+    color: #E0B45A;
+}
+
+/* ── 1. DARK LUXURY SHOWROOM HERO BANNER ─────────────────────── */
+.heroBanner {
+    position: relative;
+    width: 100%;
+    min-height: 310px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #141414;
+}
+
+.heroBgImage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform: scale(1.03);
+}
+
+.heroOverlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+            circle at 50% 48%,
+            rgba(15, 20, 30, 0.56) 0%,
+            rgba(10, 12, 18, 0.76) 100%
+        );
+    z-index: 1;
+}
+
+.heroInner {
+    position: relative;
+    z-index: 2;
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 3.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.heroBrandMark {
+    position: absolute;
+    left: 2.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 1rem 1.25rem;
+    border-radius: 16px;
+    background: rgba(18, 20, 26, 0.55);
+    border: 1px solid rgba(224, 180, 90, 0.25);
+    backdrop-filter: blur(10px);
+}
+
+.heroOrbitalBadge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.heroBrandLabel {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #FFFFFF;
+}
+
+.heroTitleBlock {
+    text-align: center;
+    max-width: 640px;
+}
+
+.heroTitle {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(2.25rem, 4.5vw, 3.25rem);
+    font-weight: 800;
+    color: #FFFFFF;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    margin-bottom: 0.75rem;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+}
+
+.heroSubtitle {
+    font-size: clamp(0.98rem, 1.5vw, 1.12rem);
+    color: rgba(255, 255, 255, 0.88);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* ── 2. OUR STORY SECTION ───────────────────────────────────── */
+.storySection {
+    padding: 5.5rem 0 4.5rem;
+    background: linear-gradient(180deg, #FAF8F4 0%, #F6F5F3 100%);
+}
+
+.storyGrid {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+    gap: 3.5rem;
+    align-items: center;
+}
+
+.outlinePillBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.78rem 1.55rem;
+    border-radius: 999px;
+    border: 1.5px solid #DFD6C7;
+    background-color: #FFFFFF;
+    color: #141414;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(20, 20, 20, 0.05);
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.outlinePillBtn:hover {
+    border-color: #C5A059;
+    background-color: #FAF7F0;
+    transform: translateY(-2px);
+}
+
+.storyVisualWrap {
+    position: relative;
+    padding: 1rem 0.5rem;
+}
+
+.storyBackdropShape {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    width: 82%;
+    height: 82%;
+    border-radius: 36px;
+    background: radial-gradient(circle at top right, #EFE4D2 0%, rgba(246, 245, 243, 0) 75%);
+    z-index: 0;
+}
+
+.storyImageFrame {
+    position: relative;
+    z-index: 1;
+    border-radius: 26px;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    box-shadow: 0 22px 46px rgba(20, 20, 20, 0.14);
+    border: 4px solid #FFFFFF;
+}
+
+.storyImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.storyImageFrame:hover .storyImage {
+    transform: scale(1.03);
+}
+
+/* ── 3. IDENTITY, VISION & VALUES (DARK NAVY BAND) ──────────── */
+.identitySection {
+    position: relative;
+    padding: 4.75rem 0 5.25rem;
+    background: linear-gradient(135deg, #0D1624 0%, #152236 55%, #0F1A2B 100%);
+    overflow: hidden;
+    color: #FFFFFF;
+}
+
+.identityWaveOverlay {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse 65% 55% at 15% 20%, rgba(197, 160, 89, 0.12), transparent 70%),
+        radial-gradient(ellipse 50% 60% at 88% 80%, rgba(56, 102, 168, 0.15), transparent 70%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.identityHeader {
+    text-align: center;
+    margin-bottom: 2.75rem;
+}
+
+.identityHeading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(1.75rem, 3vw, 2.3rem);
+    font-weight: 800;
+    color: #FFFFFF;
+    letter-spacing: -0.02em;
+}
+
+.goldAccentText {
+    color: #E0B45A;
+}
+
+.pillarsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.pillarCard {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 16px;
+    padding: 2rem 1.35rem 1.85rem;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.pillarCard:hover {
+    transform: translateY(-4px);
+    border-color: rgba(224, 180, 90, 0.45);
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.pillarIconWrap {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 1.1rem;
+    border-radius: 14px;
+    background: rgba(224, 180, 90, 0.12);
+    border: 1px solid rgba(224, 180, 90, 0.28);
+    color: #E0B45A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pillarTitle {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 0.55rem;
+}
+
+.pillarDesc {
+    font-size: 0.84rem;
+    color: rgba(255, 255, 255, 0.72);
+    line-height: 1.55;
+}
+
+/* ── 4. WHY CHOOSE TECHIO SECTION ───────────────────────────── */
+.whySection {
+    padding: 5.5rem 0 4.25rem;
+    background-color: #F6F5F3;
+}
+
+.whyGrid {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.goldPillBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.82rem 1.75rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #F0C770 0%, #D99B38 100%);
+    color: #141414;
+    font-size: 0.9rem;
+    font-weight: 800;
+    box-shadow: 0 10px 24px rgba(217, 155, 56, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.goldPillBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(217, 155, 56, 0.36);
+}
+
+.trustBentoGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.trustCard {
+    background-color: #FFFFFF;
+    border: 1px solid #EBE7DF;
+    border-radius: 16px;
+    padding: 1.25rem 1.15rem;
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    box-shadow: 0 8px 24px rgba(20, 20, 20, 0.04);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.trustCard:hover {
+    transform: translateY(-3px);
+    border-color: #DFD6C7;
+    box-shadow: 0 14px 28px rgba(20, 20, 20, 0.08);
+}
+
+.trustIconBox {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background-color: #FAF6EE;
+    border: 1px solid #EFE4CE;
+    color: #1A2436;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.trustTextWrap {
+    min-width: 0;
+}
+
+.trustTitle {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #141414;
+    line-height: 1.25;
+}
+
+.trustSubtitle {
+    font-size: 0.77rem;
+    color: #8E8D8A;
+    margin-top: 0.15rem;
+}
+
+/* ── 5. BOTTOM ROUNDED SHOWCASE CTA BANNER ──────────────────── */
+.bottomCtaSection {
+    padding: 1.5rem 0 5.5rem;
+    background-color: #F6F5F3;
+}
+
+.ctaBannerCard {
+    position: relative;
+    border-radius: 26px;
+    overflow: hidden;
+    min-height: 310px;
+    display: flex;
+    align-items: center;
+    background-color: #0D1624;
+    box-shadow: 0 24px 50px rgba(13, 22, 36, 0.18);
+}
+
+.ctaBgImage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right bottom;
+}
+
+.ctaGradientMask {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        #0D1624 0%,
+        #0F1B2D 34%,
+        rgba(15, 27, 45, 0.85) 48%,
+        rgba(15, 27, 45, 0.12) 72%,
+        rgba(15, 27, 45, 0) 100%
+    );
+    z-index: 1;
+}
+
+.ctaContentCol {
+    position: relative;
+    z-index: 2;
+    padding: 3.25rem 3.5rem;
+    max-width: 480px;
+}
+
+.ctaBrandBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 1rem;
+}
+
+.ctaHomeIcon {
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    background: rgba(224, 180, 90, 0.18);
+    border: 1px solid rgba(224, 180, 90, 0.45);
+    color: #E0B45A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ctaBrandWord {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #FFFFFF;
+}
+
+.ctaHeading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+    font-weight: 800;
+    color: #FFFFFF;
+    line-height: 1.14;
+    letter-spacing: -0.025em;
+    margin-bottom: 1.75rem;
+}
+
+.goldPillBtnLarge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.88rem 1.85rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #F0C770 0%, #D99B38 100%);
+    color: #141414;
+    font-size: 0.92rem;
+    font-weight: 800;
+    box-shadow: 0 12px 26px rgba(217, 155, 56, 0.32);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.goldPillBtnLarge:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px rgba(217, 155, 56, 0.42);
+}
+
+/* ── RESPONSIVE DESIGN (TABLET & MOBILE) ────────────────────── */
+@media (max-width: 1024px) {
+    .heroBrandMark {
+        display: none;
+    }
+
+    .storyGrid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .pillarsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .whyGrid {
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+    }
+
+    .trustBentoGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding: 0 1.25rem;
+    }
+
+    .heroBanner {
+        min-height: 240px;
+    }
+
+    .storySection {
+        padding: 3.5rem 0 3rem;
+    }
+
+    .identitySection {
+        padding: 3.5rem 0 4rem;
+    }
+
+    .pillarsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .whySection {
+        padding: 3.5rem 0 3rem;
+    }
+
+    .trustBentoGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .ctaBannerCard {
+        min-height: 360px;
+        align-items: flex-start;
+    }
+
+    .ctaGradientMask {
+        background: linear-gradient(
+            180deg,
+            #0D1624 0%,
+            rgba(13, 22, 36, 0.92) 48%,
+            rgba(13, 22, 36, 0.35) 100%
+        );
+    }
+
+    .ctaContentCol {
+        padding: 2rem 1.5rem;
+    }
+}

@@ -1,0 +1,169 @@
+.container {
+    max-width: 1100px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 1.75rem;
+}
+
+.ordersList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.orderCard {
+    background-color: #ffffff;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.orderHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #f1f5f9;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.orderId {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.orderDate {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+.statusBadge {
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.35rem 0.85rem;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.pending {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+.processing {
+    background-color: #e0f2fe;
+    color: #0284c7;
+}
+
+.shipped {
+    background-color: #f3e8ff;
+    color: #9333ea;
+}
+
+.delivered {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.cancelled {
+    background-color: #fef2f2;
+    color: #ef4444;
+}
+
+.itemsRow {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+}
+
+.itemThumb {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    object-fit: contain;
+    background-color: #ECEBE8;
+    border: 1px solid #DFD6C7;
+    padding: 0.25rem;
+}
+
+.orderFooter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1rem;
+    border-top: 1px solid #DFD6C7;
+}
+
+.totalPrice {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #141414;
+}
+
+.detailsBtn {
+    padding: 0.65rem 1.25rem;
+    border-radius: 99px;
+    border: 1px solid #DFD6C7;
+    background-color: #ECEBE8;
+    color: #141414;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.detailsBtn:hover {
+    background-color: rgba(242, 100, 68, 0.1);
+    border-color: #F26444;
+    color: #F26444;
+}
+
+.emptyState {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #ffffff;
+    border-radius: 20px;
+    border: 1px dashed #cbd5e1;
+}
+
+.shopBtn {
+    display: inline-block;
+    margin-top: 1.25rem;
+    background-color: #141414;
+    color: #ffffff;
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+@media (max-width: 640px) {
+    .container {
+        margin: 1.5rem auto;
+        padding: 0 1rem;
+    }
+
+    .title {
+        font-size: 1.6rem;
+    }
+
+    .orderCard {
+        padding: 1.15rem;
+    }
+
+    .orderFooter {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+}

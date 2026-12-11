@@ -1,0 +1,940 @@
+/* ── TECHIO MY ACCOUNT DASHBOARD (REFERENCE MODEL UI) ───────── */
+
+.pageShell {
+    width: 100%;
+    min-height: calc(100vh - 120px);
+    background: radial-gradient(circle at top left, #FDF2F4 0%, #F6F5F3 45%, #F6F5F3 100%);
+    padding: 2.25rem 0 4rem;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* ── MAIN BLUSH-ELEVATED ACCOUNT CARD ───────────────────────── */
+.accountCard {
+    background: linear-gradient(135deg, #FFFFFF 0%, #FFF7F8 58%, #FFF2F4 100%);
+    border-radius: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    padding: 2rem 2.25rem 2.15rem;
+    box-shadow:
+        0 20px 50px rgba(20, 20, 20, 0.06),
+        0 2px 12px rgba(216, 30, 66, 0.04);
+    margin-bottom: 2rem;
+}
+
+.cardTopHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.cardHeadingGroup {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.crimsonVerticalBar {
+    width: 4px;
+    height: 24px;
+    border-radius: 99px;
+    background-color: #D81E42;
+    display: inline-block;
+}
+
+.cardHeading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: #141414;
+    letter-spacing: -0.02em;
+}
+
+.topHeaderActions {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+}
+
+.adminQuickPill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.52rem 1rem;
+    border-radius: 999px;
+    background-color: #141414;
+    color: #FFFFFF;
+    font-size: 0.82rem;
+    font-weight: 700;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.adminQuickPill:hover {
+    background-color: #2B2B2B;
+    transform: translateY(-1px);
+}
+
+.settingsPillBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.52rem 1rem;
+    border-radius: 999px;
+    background-color: #FFFFFF;
+    border: 1px solid #EAE2E4;
+    color: #262626;
+    font-size: 0.84rem;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(20, 20, 20, 0.04);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.settingsPillBtn:hover {
+    border-color: #D81E42;
+    transform: translateY(-1px);
+}
+
+.savedToast {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background-color: #ECFDF5;
+    color: #065F46;
+    border: 1px solid #A7F3D0;
+    padding: 0.48rem 1rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+}
+
+/* ── PROFILE HERO 3-COLUMN LAYOUT ───────────────────────────── */
+.profileHeroRow {
+    display: grid;
+    grid-template-columns: auto 1fr auto 225px;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2.15rem;
+}
+
+/* Avatar Column */
+.avatarColumn {
+    display: flex;
+    justify-content: center;
+}
+
+.avatarRingOuter {
+    position: relative;
+    width: 154px;
+    height: 154px;
+    border-radius: 50%;
+    padding: 6px;
+    background: linear-gradient(135deg, #FCE4E9 0%, #FFFFFF 100%);
+    box-shadow: 0 12px 28px rgba(216, 30, 66, 0.1);
+}
+
+.avatarInnerCircle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    background: linear-gradient(135deg, #FCE8EC 0%, #F9D2DA 100%);
+    border: 3px solid #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatarPhotoImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatarInitialText {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 3.25rem;
+    font-weight: 800;
+    color: #C91C3B;
+}
+
+.avatarCameraBadge {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #D81E42;
+    color: #FFFFFF;
+    border: 2.5px solid #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 14px rgba(216, 30, 66, 0.35);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.avatarCameraBadge:hover {
+    background-color: #B81636;
+    transform: scale(1.06);
+}
+
+.hiddenFileInput {
+    display: none;
+}
+
+/* Identity Column */
+.identityColumn {
+    min-width: 0;
+}
+
+.nameVerifiedRow {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+.profileName {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.78rem;
+    font-weight: 800;
+    color: #141414;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    overflow-wrap: anywhere;
+}
+
+.emailRow {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.35rem;
+    color: #6B7280;
+    font-size: 0.94rem;
+}
+
+.emailIcon {
+    color: #8E8D8A;
+    flex-shrink: 0;
+}
+
+.profileEmail {
+    overflow-wrap: anywhere;
+}
+
+.memberBadgeRow {
+    margin-top: 0.75rem;
+}
+
+.memberPillBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+    background-color: #FCE6EB;
+    color: #C91C3B;
+    padding: 0.34rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+/* 3-Stat Bar */
+.statsStrip {
+    margin-top: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    flex-wrap: wrap;
+}
+
+.statBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 78px;
+    padding: 0.25rem 0.35rem;
+    border-radius: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.statBlock:hover {
+    background-color: rgba(216, 30, 66, 0.05);
+}
+
+.statIcon {
+    color: #D81E42;
+    margin-bottom: 0.28rem;
+}
+
+.statNumber {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #141414;
+    line-height: 1.2;
+}
+
+.statLocationValue {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #141414;
+    line-height: 1.2;
+    max-width: 140px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.statCaption {
+    font-size: 0.76rem;
+    color: #7A777B;
+    margin-top: 0.12rem;
+}
+
+.statDivider {
+    width: 1px;
+    height: 36px;
+    background-color: #EAE0E3;
+}
+
+.verticalDividerCol {
+    width: 1px;
+    height: 145px;
+    background-color: #F0E6E9;
+}
+
+/* Actions Column */
+.actionsColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 0.72rem;
+    width: 100%;
+}
+
+.primaryActionBtn {
+    width: 100%;
+    height: 44px;
+    padding: 0 1.2rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #E22349 0%, #C8193B 100%);
+    color: #FFFFFF;
+    font-size: 0.88rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 8px 18px rgba(216, 30, 66, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primaryActionBtn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(216, 30, 66, 0.36);
+}
+
+.btnIconLabel {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.outlineActionBtn {
+    width: 100%;
+    height: 44px;
+    padding: 0 1.2rem;
+    border-radius: 999px;
+    background-color: #FFFFFF;
+    border: 1.5px solid #D81E42;
+    color: #141414;
+    font-size: 0.88rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.outlineActionBtn:hover {
+    background-color: #FFF5F7;
+    transform: translateY(-1px);
+}
+
+.softLogoutBtn {
+    width: 100%;
+    height: 44px;
+    padding: 0 1.2rem;
+    border-radius: 999px;
+    background-color: #FDF0F2;
+    border: 1px solid #F6D2DA;
+    color: #C91C3B;
+    font-size: 0.88rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.softLogoutBtn:hover {
+    background-color: #FCE2E7;
+    transform: translateY(-1px);
+}
+
+/* ── FLOATING BOTTOM 6-TAB BAR ──────────────────────────────── */
+.tabsDock {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    border: 1px solid #F2E7EA;
+    padding: 0.35rem;
+    box-shadow: 0 8px 24px rgba(20, 20, 20, 0.04);
+}
+
+.tabItemBtn {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 0.85rem 0.5rem;
+    border-radius: 16px;
+    color: #6B7280;
+    font-size: 0.84rem;
+    font-weight: 600;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.tabItemBtn:hover {
+    color: #D81E42;
+}
+
+.tabItemWithDivider::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 24%;
+    height: 52%;
+    width: 1px;
+    background-color: #EEE7E9;
+}
+
+.tabItemActive {
+    background-color: #FCE9EE;
+    color: #D81E42;
+    font-weight: 700;
+}
+
+.tabItemActive::before {
+    display: none;
+}
+
+.tabItemActive::after {
+    content: "";
+    position: absolute;
+    bottom: 2px;
+    left: 20%;
+    right: 20%;
+    height: 2.5px;
+    border-radius: 99px;
+    background-color: #D81E42;
+}
+
+.tabIcon {
+    flex-shrink: 0;
+}
+
+.tabLabel {
+    white-space: nowrap;
+}
+
+/* ── DYNAMIC TAB WORKSPACE BELOW ACCOUNT CARD ───────────────── */
+.tabWorkspace {
+    width: 100%;
+}
+
+.profileTabStack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.panelCard {
+    background-color: #FFFFFF;
+    border-radius: 22px;
+    border: 1px solid #EAE4DF;
+    padding: 1.75rem 2rem;
+    box-shadow: 0 10px 30px rgba(20, 20, 20, 0.04);
+}
+
+.panelHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.35rem;
+    flex-wrap: wrap;
+}
+
+.panelTitle {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #141414;
+}
+
+.viewAllLink {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #D81E42;
+}
+
+.viewAllLink:hover {
+    text-decoration: underline;
+}
+
+.editTextBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 0.95rem;
+    border-radius: 999px;
+    background-color: #FFF3F5;
+    border: 1px solid #F6D2DA;
+    color: #C91C3B;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.cancelInlineBtn {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #6B7280;
+}
+
+/* Form & Inputs */
+.formGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.fieldLabel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #374151;
+}
+
+.textInput {
+    height: 42px;
+    padding: 0 0.9rem;
+    border-radius: 10px;
+    border: 1px solid #DCD6D0;
+    background-color: #FAF9F7;
+    color: #141414;
+    font-size: 0.9rem;
+}
+
+.textInput:focus {
+    outline: none;
+    border-color: #D81E42;
+    background-color: #FFFFFF;
+}
+
+.formFooterActions {
+    margin-top: 1.15rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.saveCrimsonBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.65rem 1.45rem;
+    border-radius: 999px;
+    background-color: #D81E42;
+    color: #FFFFFF;
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.saveCrimsonBtn:hover {
+    background-color: #B81636;
+}
+
+/* Info Grid */
+.infoGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.infoTile {
+    background-color: #F9F8F6;
+    border: 1px solid #ECE7E2;
+    border-radius: 14px;
+    padding: 1rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.infoLabel {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #8E8D8A;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.infoValue {
+    font-size: 0.94rem;
+    font-weight: 700;
+    color: #141414;
+    overflow-wrap: anywhere;
+}
+
+/* Wishlist Grid & Empty States */
+.productGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+    gap: 1.35rem;
+}
+
+.emptyBox {
+    background-color: #FAF8F6;
+    padding: 2.25rem 1.5rem;
+    border-radius: 16px;
+    border: 1px dashed #DFD6C7;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.mutedMessage {
+    color: #6B7280;
+    font-size: 0.94rem;
+}
+
+/* Orders Tab */
+.ordersList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.orderRowCard {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-radius: 14px;
+    background-color: #FAF9F7;
+    border: 1px solid #EAE4DF;
+    flex-wrap: wrap;
+}
+
+.orderIdText {
+    font-weight: 800;
+    color: #141414;
+    font-size: 0.95rem;
+}
+
+.orderMetaText {
+    font-size: 0.82rem;
+    color: #7A777B;
+    margin-top: 0.2rem;
+}
+
+.orderRightSide {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.orderStatusBadge {
+    padding: 0.28rem 0.75rem;
+    border-radius: 999px;
+    background-color: #FCE9EE;
+    color: #C91C3B;
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.orderTotalText {
+    font-weight: 800;
+    color: #141414;
+}
+
+.orderDetailLink {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: #D81E42;
+}
+
+/* Addresses Tab */
+.addressFormBox {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #ECE7E2;
+}
+
+.addressListGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.addressCard {
+    border: 1px solid #EAE4DF;
+    background-color: #FAF9F7;
+    border-radius: 16px;
+    padding: 1.2rem;
+}
+
+.addressCardDefault {
+    border-color: #D81E42;
+    background-color: #FFF8F9;
+}
+
+.addressTopRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.6rem;
+}
+
+.addressLabelPill {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: #141414;
+    background-color: #ECEBE8;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+}
+
+.defaultTag {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #D81E42;
+}
+
+.addressLine {
+    font-weight: 600;
+    color: #141414;
+    font-size: 0.92rem;
+}
+
+.addressCity {
+    font-size: 0.84rem;
+    color: #6B7280;
+    margin-top: 0.2rem;
+}
+
+.addressActions {
+    margin-top: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.setDefaultBtn {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #D81E42;
+}
+
+.deleteAddrBtn {
+    color: #8E8D8A;
+    padding: 0.25rem;
+}
+
+.deleteAddrBtn:hover {
+    color: #D81E42;
+}
+
+/* Security & Support Tabs */
+.securityGrid,
+.supportGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.securityItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.15rem;
+    border-radius: 14px;
+    background-color: #FAF9F7;
+    border: 1px solid #EAE4DF;
+}
+
+.securityTitle {
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #141414;
+    margin-bottom: 0.2rem;
+}
+
+.securityDesc {
+    font-size: 0.84rem;
+    color: #6B7280;
+    line-height: 1.5;
+}
+
+.verifiedTag {
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    background-color: #ECFDF5;
+    color: #065F46;
+    font-size: 0.76rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.softLogoutBtnSmall {
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    background-color: #FDF0F2;
+    border: 1px solid #F6D2DA;
+    color: #C91C3B;
+    font-size: 0.82rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.supportCard {
+    padding: 1.25rem;
+    border-radius: 16px;
+    background-color: #FAF9F7;
+    border: 1px solid #EAE4DF;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+}
+
+/* ── RESPONSIVE DESIGN ──────────────────────────────────────── */
+@media (max-width: 960px) {
+    .profileHeroRow {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .verticalDividerCol {
+        display: none;
+    }
+
+    .nameVerifiedRow,
+    .emailRow,
+    .memberBadgeRow,
+    .statsStrip {
+        justify-content: center;
+    }
+
+    .actionsColumn {
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .tabsDock {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.25rem;
+    }
+
+    .tabItemWithDivider::before {
+        display: none;
+    }
+
+    .infoGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .formGrid,
+    .addressListGrid,
+    .securityGrid,
+    .supportGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 0 1rem;
+    }
+
+    .accountCard {
+        padding: 1.45rem 1.15rem 1.5rem;
+        border-radius: 22px;
+    }
+
+    .avatarRingOuter {
+        width: 124px;
+        height: 124px;
+    }
+
+    .profileName {
+        font-size: 1.45rem;
+    }
+
+    .statsStrip {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.35rem;
+        width: 100%;
+    }
+
+    .statBlock {
+        min-width: 0;
+        padding: 0.35rem 0.25rem;
+    }
+
+    .statLocationValue {
+        max-width: 100%;
+        font-size: 0.85rem;
+    }
+
+    .statDivider {
+        display: none;
+    }
+
+    .tabsDock {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .panelCard {
+        padding: 1.25rem 1.1rem;
+    }
+
+    .infoGrid {
+        grid-template-columns: 1fr;
+    }
+}

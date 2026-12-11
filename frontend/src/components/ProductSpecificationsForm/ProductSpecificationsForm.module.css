@@ -1,0 +1,265 @@
+/* ── TECHIO DYNAMIC PRODUCT SPECIFICATIONS FORM (SOFT BLUSH THEME) ── */
+
+.specSection {
+    margin-top: 0.75rem;
+}
+
+.sectionHeaderRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid #F0DFE4;
+    flex-wrap: wrap;
+}
+
+.headingGroup {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.accentBar {
+    width: 4px;
+    height: 20px;
+    border-radius: 99px;
+    background-color: #B82035;
+}
+
+.sectionTitle {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #292329;
+    margin: 0;
+}
+
+.categoryBadgePill {
+    padding: 0.32rem 0.9rem;
+    border-radius: 999px;
+    background-color: #F5E9EC;
+    color: #B82035;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    border: 1px solid #E7C8D0;
+}
+
+.emptyCategoryPrompt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    padding: 1.65rem;
+    border-radius: 14px;
+    background-color: #FFF9F8;
+    border: 1.5px dashed #D99AA5;
+    color: #5C4F55;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.promptDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #B82035;
+    flex-shrink: 0;
+}
+
+.categoryNotice {
+    background-color: #FFF9F8;
+    border: 1px solid #E7C8D0;
+    color: #292329;
+    padding: 0.85rem 1.15rem;
+    border-radius: 12px;
+    margin-bottom: 1.35rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.categoryNotice strong {
+    color: #B82035;
+}
+
+.specGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem;
+}
+
+.fieldGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.42rem;
+}
+
+.fullWidth {
+    grid-column: span 2;
+}
+
+.label {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: #292329;
+    display: flex;
+    align-items: center;
+    gap: 0.32rem;
+}
+
+.unitTag {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #826E75;
+}
+
+.requiredMark {
+    color: #B82035;
+    font-weight: 800;
+}
+
+.unitInputWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input {
+    width: 100%;
+    padding: 0.75rem 0.95rem;
+    border: 1.5px solid #EAD7DC;
+    border-radius: 10px;
+    font-size: 0.94rem;
+    color: #292329;
+    background-color: #FFF9F8;
+    outline: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:hover {
+    border-color: #D99AA5;
+}
+
+.input:focus {
+    border-color: #B82035;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(184, 32, 53, 0.1);
+}
+
+.inputWithUnit {
+    padding-right: 4.5rem;
+}
+
+.inputError {
+    border-color: #B82035;
+    background-color: #FFF2F4;
+}
+
+.inlineUnitPill {
+    position: absolute;
+    right: 0.6rem;
+    padding: 0.22rem 0.55rem;
+    border-radius: 6px;
+    background-color: #F5E9EC;
+    color: #7D2634;
+    font-size: 0.75rem;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+/* Checkbox Card */
+.checkboxCard {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.74rem 0.95rem;
+    border-radius: 10px;
+    border: 1.5px solid #EAD7DC;
+    background-color: #FFF9F8;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.checkboxCard:hover {
+    border-color: #D99AA5;
+}
+
+.checkboxCardActive {
+    border-color: #B82035;
+    background-color: #F5E9EC;
+}
+
+.checkboxInput {
+    width: 17px;
+    height: 17px;
+    accent-color: #B82035;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.checkboxLabelText {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #292329;
+}
+
+/* Multi-select Chips */
+.multiSelectWrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    background-color: #FFF9F8;
+    border: 1.5px solid #EAD7DC;
+}
+
+.multiChip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.42rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid #DFC4CC;
+    background-color: #FFFFFF;
+    color: #292329;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.multiChip:hover {
+    border-color: #D99AA5;
+    background-color: #F5E9EC;
+}
+
+.multiChipActive {
+    background-color: #B82035;
+    border-color: #B82035;
+    color: #FFFFFF;
+}
+
+.multiChipActive:hover {
+    background-color: #9E192B;
+    border-color: #9E192B;
+}
+
+.errorText {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #B82035;
+}
+
+@media (max-width: 720px) {
+    .specGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .fullWidth {
+        grid-column: span 1;
+    }
+}

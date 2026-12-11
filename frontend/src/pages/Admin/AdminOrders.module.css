@@ -1,0 +1,134 @@
+.container {
+    max-width: 1240px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 1.75rem;
+}
+
+.tableCard {
+    background-color: #ffffff;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    padding: 1.5rem;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.table th {
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 2px solid #e2e8f0;
+    color: #475569;
+    font-weight: 700;
+}
+
+.table td {
+    padding: 1rem;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.statusSelect {
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 0.85rem;
+    font-weight: 700;
+    outline: none;
+}
+
+.actionBtnGroup {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.blockBtn {
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #f87171;
+    background-color: #fef2f2;
+    color: #dc2626;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.blockBtn:hover:not(:disabled) {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.unblockBtn {
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #86efac;
+    background-color: #f0fdf4;
+    color: #16a34a;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.unblockBtn:hover:not(:disabled) {
+    background-color: #16a34a;
+    color: #ffffff;
+}
+
+.deleteBtn {
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    color: #64748b;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.deleteBtn:hover:not(:disabled) {
+    border-color: #ef4444;
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+.blockBtn:disabled,
+.unblockBtn:disabled,
+.deleteBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.badgeActive {
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background-color: #f0fdf4;
+    color: #16a34a;
+    text-transform: uppercase;
+}
+
+.badgeBlocked {
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background-color: #fef2f2;
+    color: #dc2626;
+    text-transform: uppercase;
+}

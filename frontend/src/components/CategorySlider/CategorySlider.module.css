@@ -1,0 +1,43 @@
+.sliderWrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 0.5rem 0 1.5rem;
+}
+
+/* Linear infinite continuous track */
+.track {
+    display: flex;
+    gap: 1.5rem;
+    width: max-content;
+    animation: continuousMarquee 30s linear infinite;
+    will-change: transform;
+}
+
+/* Pause continuous slide when mouse hovers or clicks */
+.sliderWrapper:hover .track,
+.paused {
+    animation-play-state: paused !important;
+}
+
+.cardItem {
+    flex: 0 0 280px;
+    min-width: 280px;
+}
+
+@media (min-width: 768px) {
+    .cardItem {
+        flex: 0 0 300px;
+        min-width: 300px;
+    }
+}
+
+@keyframes continuousMarquee {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}

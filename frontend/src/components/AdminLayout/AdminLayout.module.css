@@ -1,0 +1,25 @@
+.adminContainer {
+    display: flex;
+    min-height: calc(100vh - 72px);
+    background-color: #FAF7F2;
+    width: 100%;
+    overflow-x: clip;
+}
+
+.contentArea {
+    flex: 1;
+    min-width: 0;
+    padding: 2.25rem;
+    max-width: 1360px;
+    overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+    .adminContainer {
+        flex-direction: column;
+    }
+
+    .contentArea {
+        padding: 1.25rem 1rem;
+    }
+}

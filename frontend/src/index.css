@@ -1,0 +1,87 @@
+:root {
+  /* ── Alabaster, Charcoal, Muted Warm Gray, Coral & Packaging Palette ── */
+  --color-alabaster: #F6F5F3;
+  --color-off-white: #ECEBE8;
+  --color-cream: #DFD6C7;
+  --color-cream-soft: #F6F5F3;
+  --color-milk: #F6F5F3;
+  --color-milk-subtle: #ECEBE8;
+  --color-white: #FFFFFF;
+  --color-black: #141414;
+  --color-black-pure: #141414;
+  --color-black-soft: #1C1C1C;
+  --color-matte-black: #1C1C1C;
+  --color-charcoal: #141414;
+  --color-warm-gray: #8E8D8A;
+  --color-cool-gray: #9A9A9A;
+  --color-coral: #F26444;
+  --color-coral-hover: #D94E30;
+  --color-coral-soft: rgba(242, 100, 68, 0.14);
+  --color-border-milk: #DFD6C7;
+
+  /* Theme mappings */
+  --primary: #141414;
+  --primary-hover: #1C1C1C;
+  --accent: #F26444;
+  --accent-soft: #F26444;
+  --accent-hover: #D94E30;
+  --bg-color: #F6F5F3; /* Warm Off-White / Alabaster */
+  --card-bg: #ECEBE8;
+  --text-main: #141414; /* Charcoal Black */
+  --text-muted: #8E8D8A; /* Muted Warm Gray */
+  --border-color: #DFD6C7; /* Cream / Beige */
+  --success: #10b981;
+  --danger: #F26444;
+  --font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --shadow-sm: 0 1px 3px 0 rgba(20, 20, 20, 0.04);
+  --shadow-md: 0 4px 10px -1px rgba(20, 20, 20, 0.07), 0 2px 4px -1px rgba(20, 20, 20, 0.04);
+  --shadow-lg: 0 12px 24px -4px rgba(20, 20, 20, 0.09), 0 4px 8px -2px rgba(20, 20, 20, 0.04);
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  overflow-x: clip;
+  max-width: 100vw;
+  width: 100%;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(242, 100, 68, 0.22);
+  color: #141414;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

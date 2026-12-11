@@ -1,0 +1,529 @@
+/* ===================================================
+   Electros Modern Auth UI — Cream, Milk, White, Black & Soft Blue Theme
+   =================================================== */
+
+.pageWrapper {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 1rem;
+    background: radial-gradient(circle at 50% 20%, #F6F5F3 0%, #ECEBE8 50%, #DFD6C7 100%);
+}
+
+/* ── Centered Card (Phone-proportioned sleek frame) ── */
+.authCard {
+    width: 100%;
+    max-width: 440px;
+    background-color: #ffffff;
+    border-radius: 36px;
+    border: 1px solid #DFD6C7;
+    padding: 2.5rem 2.25rem;
+    box-shadow: 0 20px 45px -12px rgba(20, 20, 20, 0.08), 0 8px 24px -6px rgba(20, 20, 20, 0.04);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Top Subtle Coral Glow */
+.authCard::before {
+    content: '';
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(242, 100, 68, 0.16) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* ── Top Header Section (Centered) ── */
+.headerSection {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.brandRow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 auto 1.1rem;
+}
+
+.brandIconWrap {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #141414 0%, #1C1C1C 100%);
+    color: #F26444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(20, 20, 20, 0.25);
+}
+
+.brandName {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #141414;
+    letter-spacing: -0.5px;
+}
+
+.brandDot {
+    color: #F26444;
+}
+
+.headline {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #141414;
+    line-height: 1.25;
+    letter-spacing: -0.5px;
+    text-align: center;
+    margin-bottom: 0.65rem;
+}
+
+.headlineAccent {
+    color: #F26444;
+}
+
+.accentBar {
+    width: 36px;
+    height: 3.5px;
+    background-color: #F26444;
+    border-radius: 99px;
+    margin: 0.65rem auto;
+}
+
+.subtext {
+    font-size: 0.88rem;
+    color: #8E8D8A;
+    font-weight: 500;
+    text-align: center;
+    max-width: 340px;
+}
+
+/* ── Center Showcase / Mini Carousel with Real Images ── */
+.showcaseBox {
+    background: linear-gradient(180deg, #ECEBE8 0%, #FFFFFF 100%);
+    border: 1px solid #DFD6C7;
+    border-radius: 22px;
+    padding: 1.25rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 1.75rem;
+    box-shadow: 0 2px 10px rgba(20, 20, 20, 0.03);
+}
+
+.showcaseIllustration {
+    margin-bottom: 0.6rem;
+}
+
+.showcaseImgWrapper {
+    position: relative;
+    width: 88px;
+    height: 88px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 22px rgba(242, 100, 68, 0.14);
+    border: 2px solid #DFD6C7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.85rem;
+}
+
+.showcaseImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+    animation: fadeIn 0.35s ease;
+}
+
+.bagBadge {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #141414;
+    color: #F26444;
+    border: 1px solid rgba(242, 100, 68, 0.35);
+    font-size: 0.65rem;
+    font-weight: 750;
+    padding: 3px 10px;
+    border-radius: 99px;
+    white-space: nowrap;
+    box-shadow: 0 3px 8px rgba(20, 20, 20, 0.3);
+    letter-spacing: 0.2px;
+}
+
+.showcaseTitle {
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: #141414;
+    margin: 0.4rem 0 0.2rem;
+}
+
+.showcaseSubtitle {
+    font-size: 0.78rem;
+    color: #8E8D8A;
+    line-height: 1.4;
+    max-width: 280px;
+    margin-bottom: 0.6rem;
+}
+
+/* Dots Row */
+.dotsRow {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 0.2rem;
+}
+
+.dot {
+    width: 6.5px;
+    height: 6.5px;
+    border-radius: 50%;
+    background-color: #9A9A9A;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.activeDot {
+    width: 18px;
+    border-radius: 99px;
+    background-color: #141414;
+}
+
+/* ── Notices ── */
+.errorBox {
+    background-color: #fef2f2;
+    color: #dc2626;
+    padding: 0.75rem 1rem;
+    border-radius: 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1.25rem;
+    border: 1px solid #fecaca;
+    animation: fadeIn 0.2s ease;
+}
+
+.infoBox {
+    background-color: #F0F7FF;
+    color: #0284c7;
+    padding: 0.75rem 1rem;
+    border-radius: 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1.25rem;
+    border: 1px solid #BAE6FD;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Form Inputs (Floating Pill Cards with Soft Shadow) ── */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+}
+
+.inputCard {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1.5px solid #DFD6C7;
+    border-radius: 18px;
+    padding: 0.55rem 0.75rem;
+    box-shadow: 0 4px 14px rgba(20, 20, 20, 0.03);
+    transition: all 0.22s ease;
+}
+
+.inputCard:focus-within {
+    border-color: #F26444;
+    box-shadow: 0 6px 18px rgba(242, 100, 68, 0.15), 0 0 0 3px rgba(242, 100, 68, 0.2);
+}
+
+.inputIconBox {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 12px;
+    background-color: rgba(242, 100, 68, 0.1);
+    color: #F26444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0.75rem;
+}
+
+.textInput {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 0.92rem;
+    color: #141414;
+    font-family: inherit;
+    font-weight: 500;
+}
+
+.textInput::placeholder {
+    color: #9A9A9A;
+    font-weight: 400;
+}
+
+.togglePasswordBtn {
+    background: transparent;
+    border: none;
+    color: #8E8D8A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: color 0.15s ease;
+}
+
+.togglePasswordBtn:hover {
+    color: #F26444;
+}
+
+/* ── Forgot Password ── */
+.forgotRow {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -0.25rem;
+}
+
+.forgotBtn {
+    background: transparent;
+    border: none;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #8E8D8A;
+    cursor: pointer;
+    padding: 2px 4px;
+    transition: color 0.2s ease;
+}
+
+.forgotBtn:hover {
+    color: #F26444;
+    text-decoration: underline;
+}
+
+/* ── Primary Submit Button ── */
+.submitBtn {
+    height: 52px;
+    border-radius: 99px;
+    background: linear-gradient(135deg, #141414 0%, #1C1C1C 100%);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(20, 20, 20, 0.25);
+    transition: all 0.22s ease;
+    margin-top: 0.4rem;
+}
+
+.submitBtn:hover:not(:disabled) {
+    background: #1C1C1C;
+    border-color: #F26444;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(20, 20, 20, 0.35), 0 0 14px rgba(242, 100, 68, 0.3);
+}
+
+.submitBtn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.btnArrow {
+    transition: transform 0.2s ease;
+}
+
+.submitBtn:hover:not(:disabled) .btnArrow {
+    transform: translateX(4px);
+    color: #F26444;
+}
+
+/* ── Or Divider ── */
+.dividerRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 1.35rem 0;
+}
+
+.dividerLine {
+    flex: 1;
+    height: 1px;
+    background-color: #E8E2D6;
+}
+
+.dividerText {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #94A3B8;
+}
+
+/* ── Google Social Button (Pill with Google G) ── */
+.googleBtn {
+    height: 50px;
+    border-radius: 99px;
+    background-color: #ffffff;
+    border: 1.5px solid #DFD6C7;
+    color: #141414;
+    font-size: 0.92rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(20, 20, 20, 0.03);
+    transition: all 0.2s ease;
+}
+
+.googleBtn:hover {
+    background-color: #ECEBE8;
+    border-color: #F26444;
+    color: #141414;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(20, 20, 20, 0.06);
+}
+
+/* ── Bottom Footer Row ── */
+.footerRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 1.6rem;
+    font-size: 0.88rem;
+}
+
+.footerPrompt {
+    color: #8E8D8A;
+}
+
+.footerActionLink {
+    color: #F26444;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.footerActionLink:hover {
+    color: #D94E30;
+    text-decoration: underline;
+}
+
+/* ── OTP Specific Styling for Signup ── */
+.otpWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    margin: 1rem 0;
+}
+
+.otpInputLarge {
+    width: 100%;
+    height: 60px;
+    border-radius: 18px;
+    border: 2px solid #0284c7;
+    background-color: #F0F7FF;
+    font-family: 'JetBrains Mono', monospace, sans-serif;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 8px;
+    text-align: center;
+    color: #0A0D14;
+    outline: none;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.15);
+}
+
+.otpInputLarge:focus {
+    border-color: #0369a1;
+    box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.25);
+}
+
+.resendContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.resendBtnLink {
+    background: transparent;
+    border: none;
+    color: #0284c7;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 4px;
+    transition: color 0.15s ease;
+}
+
+.resendBtnLink:hover:not(:disabled) {
+    color: #0369a1;
+    text-decoration: underline;
+}
+
+.resendBtnLink:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    .authCard {
+        border-radius: 28px;
+        padding: 2rem 1.4rem;
+    }
+
+    .headline {
+        font-size: 1.45rem;
+    }
+
+    .submitBtn, .googleBtn {
+        height: 48px;
+        font-size: 0.9rem;
+    }
+}

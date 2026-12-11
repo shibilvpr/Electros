@@ -1,0 +1,197 @@
+{
+  "users": [
+    {
+      "_id": "6ac080424bf6b597a44566a2",
+      "name": "Shibil Admin",
+      "email": "shibilvpr@gmail.com",
+      "password": "$2b$10$Y0cRRWOyfsKTSQBqDnjmgeVpdA43nouxmq3NzQgIxGdT.6Q2JJW/W",
+      "role": "admin",
+      "wishlist": [],
+      "createdAt": "2026-10-03T04:10:42.381Z",
+      "updatedAt": "2026-11-19T13:47:17.184Z",
+      "__v": 28,
+      "isBlocked": false
+    },
+    {
+      "_id": "6ad04c34d73f1d40e234b63e",
+      "name": "shan",
+      "email": "shibilshanvpr@gmail.com",
+      "password": "$2b$10$fpZNNNqmt9ugp7btdxcP4eVG/1EjOT0WJIMTegrOMxsgDD6Qovm2W",
+      "role": "user",
+      "wishlist": [],
+      "isBlocked": false,
+      "createdAt": "2026-10-15T03:44:52.275Z",
+      "updatedAt": "2026-10-15T03:44:52.275Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ae6dd06ad1351d02e919c41",
+      "name": "faris",
+      "email": "mhdsahad71@gmail.com",
+      "password": "$2b$10$nluRd00hFtNZkyfIvahRIuoJ3j85O2FypiH0RYGngKk/zyb.eUZee",
+      "role": "user",
+      "wishlist": [],
+      "isBlocked": false,
+      "createdAt": "2026-11-01T06:32:38.111Z",
+      "updatedAt": "2026-11-01T06:32:38.111Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ae6e045ad1351d02e919c4b",
+      "name": "faris",
+      "email": "techioofficials@gmail.com",
+      "password": "$2b$10$KiEihH/04l2h9kxIuRlfQ.ds3Cy.eoT8aVU4UsxQpoxaRyaGybdfy",
+      "role": "user",
+      "wishlist": [],
+      "isBlocked": false,
+      "createdAt": "2026-11-01T06:46:29.528Z",
+      "updatedAt": "2026-11-01T06:46:29.528Z",
+      "__v": 0
+    }
+  ],
+  "categories": [
+    {
+      "_id": "6ac08e63a8111ee309032c9c",
+      "name": "Home Appliances",
+      "slug": "home-appliances",
+      "description": "Modern high-torque mixer grinders, LiDAR robotic vacuums, air purifiers, and kitchen tech.",
+      "subtitle": "Smart home solutions",
+      "image": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=800&auto=format&fit=crop&q=80",
+      "__v": 0,
+      "createdAt": "2026-10-03T05:10:59.433Z",
+      "updatedAt": "2026-10-03T05:10:59.433Z"
+    },
+    {
+      "_id": "6ac08e63a8111ee309032c9a",
+      "name": "Car Accessories",
+      "slug": "car-accessories",
+      "description": "Upgrade your ride with 4K dash cams, ergonomic seat covers, interior LED lights, and mats.",
+      "subtitle": "Ultimate driving comfort",
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&auto=format&fit=crop&q=80",
+      "__v": 0,
+      "createdAt": "2026-10-03T05:10:59.432Z",
+      "updatedAt": "2026-10-03T05:10:59.432Z"
+    },
+    {
+      "_id": "6ac08e63a8111ee309032c99",
+      "name": "Electronics",
+      "slug": "electronics",
+      "description": "Explore the latest smartphones, laptops, smartwatches, and high-fidelity audio gear.",
+      "subtitle": "Premium gadget collection",
+      "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&auto=format&fit=crop&q=80",
+      "__v": 0,
+      "createdAt": "2026-10-03T05:10:59.431Z",
+      "updatedAt": "2026-10-03T05:10:59.431Z"
+    },
+    {
+      "_id": "6ac08e63a8111ee309032c9b",
+      "name": "Bike Accessories",
+      "slug": "bike-accessories",
+      "description": "Safety meets style with DOT-certified helmets, metal phone mounts, riding jackets, and gloves.",
+      "subtitle": "Rider gear & protection",
+      "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=800&auto=format&fit=crop&q=80",
+      "__v": 0,
+      "createdAt": "2026-10-03T05:10:59.432Z",
+      "updatedAt": "2026-10-03T05:10:59.432Z"
+    },
+    {
+      "_id": "6ac0a21983d3ec1db897d1bd",
+      "name": "smart Tv",
+      "slug": "smart-tv",
+      "description": "dshkjfS GASLKDlkg HBDKJFS KSHDAhlkjds djc",
+      "subtitle": "smartex",
+      "image": "https://unsplash.com/photos/person-using-silver-laptop-computer-on-desk-yFbyvpEGHFQ",
+      "createdAt": "2026-10-03T06:35:05.442Z",
+      "updatedAt": "2026-10-03T06:35:05.442Z",
+      "__v": 0
+    }
+  ],
+  "products": [
+    {
+      "_id": "6ac07933e8844d97b1f6019a",
+      "name": "Luxury Breathable Leather Seat Covers",
+      "description": "Premium ergonomic PU leather seat cushion covers with high-density sponge padding for maximum comfort and durability.",
+      "price": 5499,
+      "offerPrice": 4299,
+      "category": "Car Accessories",
+      "brand": "AutoLux",
+      "stock": 30,
+      "images": [
+        {
+          "public_id": "sample_seatcover",
+          "url": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&auto=format&fit=crop&q=80",
+          "_id": "6ac07933e8844d97b1f6019b"
+        }
+      ],
+      "rating": 0,
+      "featured": false,
+      "categoryDetails": {
+        "accessoryType": "Seat Cover",
+        "compatibleCarBrand": "Toyota / Hyundai / Honda / Tata",
+        "compatibleCarModel": "Universal Fit SUV & Hatchback",
+        "material": "Premium PU Leather",
+        "color": "Black & Tan",
+        "warranty": "1 Year"
+      },
+      "__v": 0,
+      "createdAt": "2026-10-03T03:40:35.786Z",
+      "updatedAt": "2026-10-03T03:40:35.786Z"
+    },
+    {
+      "_id": "6ae6e224ad1351d02e919c61",
+      "name": "Electric kettle",
+      "description": "small and simple carry electrical kettle",
+      "price": 2000,
+      "offerPrice": 1499,
+      "category": "Electronics",
+      "brand": "cookwell",
+      "stock": 1,
+      "images": [
+        {
+          "public_id": "Electros/products/jd9s0cofv3kdg5tcj64h",
+          "url": "https://res.cloudinary.com/hqazkrgt/image/upload/v1793517917/Electros/products/jd9s0cofv3kdg5tcj64h.png",
+          "_id": "6ae6e224ad1351d02e919c62"
+        }
+      ],
+      "rating": 0,
+      "featured": false,
+      "createdAt": "2026-11-01T06:54:28.055Z",
+      "updatedAt": "2026-11-01T06:54:28.055Z",
+      "__v": 0
+    }
+  ],
+  "orders": [
+    {
+      "_id": "6ac3b984770b7d20e6a32965",
+      "user": "6ac080424bf6b597a44566a2",
+      "orderItems": [
+        {
+          "name": "DriveSafe 4K Front & Rear Dash Cam",
+          "qty": 1,
+          "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=800&auto=format&fit=crop&q=80",
+          "price": 6999,
+          "product": "6ac07933e8844d97b1f60198",
+          "_id": "6ac3b984770b7d20e6a32966"
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Shibil Admin",
+        "phone": "3274R234B 322TJREWD",
+        "email": "shibilvpr@gmail.com",
+        "address": "hshfkgjd ugdufgDSUH gsahf",
+        "city": "kerala",
+        "state": "dcjsack",
+        "pincode": "gcAKSD"
+      },
+      "paymentMethod": "Cash on Delivery",
+      "paymentStatus": "Pending",
+      "subtotal": 6999,
+      "shippingPrice": 0,
+      "totalPrice": 6999,
+      "orderStatus": "Cancelled",
+      "createdAt": "2026-10-05T14:51:48.077Z",
+      "updatedAt": "2026-10-26T03:20:40.476Z",
+      "__v": 0
+    }
+  ]
+}

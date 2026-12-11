@@ -1,0 +1,151 @@
+/* ── TECHIO Minimalist Luxury Preloader ──────────────────────── */
+
+.preloaderOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background-color: #F6F5F3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    user-select: none;
+}
+
+/* Soft warm architectural ambient sheen */
+.ambientGlow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(
+        circle at 50% 50%,
+        rgba(234, 208, 124, 0.12) 0%,
+        rgba(246, 245, 243, 0) 62%
+    );
+}
+
+/* ── Centered TECHIO Wordmark ────────────────────────────────── */
+.centerStage {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.wordmarkRow {
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: clamp(2.8rem, 7.5vw, 5.75rem);
+    font-weight: 800;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.letterMask {
+    display: inline-block;
+    overflow: hidden;
+    padding-bottom: 0.06em;
+}
+
+.letterChar {
+    display: inline-block;
+    will-change: transform, opacity;
+}
+
+.darkLetter {
+    color: #0B0D12;
+}
+
+.goldLetter {
+    background: linear-gradient(135deg, #EAD07C 0%, #C5A059 52%, #9A7222 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.brandTagline {
+    margin: 0.85rem 0 0 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(0.66rem, 1vw, 0.8rem);
+    font-weight: 600;
+    letter-spacing: 0.34em;
+    color: #78716C;
+    text-transform: uppercase;
+}
+
+/* ── Bottom-Right Loading Percentage ─────────────────────────── */
+.counterContainer {
+    position: absolute;
+    bottom: 2.15rem;
+    right: 2.75rem;
+    z-index: 2;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.12rem;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-variant-numeric: tabular-nums;
+}
+
+.counterNumber {
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    color: #0B0D12;
+}
+
+.counterPercentSign {
+    font-size: clamp(1rem, 1.6vw, 1.35rem);
+    font-weight: 700;
+    color: #C5A059;
+}
+
+/* ── Bottom Thin Gold Progress Bar ───────────────────────────── */
+.progressTrack {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: rgba(11, 13, 18, 0.07);
+    z-index: 3;
+    overflow: hidden;
+}
+
+.progressFill {
+    width: 100%;
+    height: 100%;
+    transform-origin: left center;
+    background: linear-gradient(90deg, #B88E38 0%, #DFBA69 50%, #F5DF97 100%);
+    box-shadow: 0 0 10px rgba(197, 160, 89, 0.4);
+    will-change: transform;
+}
+
+/* ── Responsive Tablet & Mobile ──────────────────────────────── */
+@media (max-width: 768px) {
+    .counterContainer {
+        bottom: 1.65rem;
+        right: 1.75rem;
+    }
+
+    .brandTagline {
+        letter-spacing: 0.22em;
+    }
+}
+
+@media (max-width: 480px) {
+    .counterContainer {
+        bottom: 1.35rem;
+        right: 1.25rem;
+    }
+
+    .brandTagline {
+        letter-spacing: 0.16em;
+    }
+}

@@ -1,0 +1,261 @@
+/* ── TECHIO ADMIN ADD / EDIT PRODUCT (SOFT BLUSH & WHITE THEME) ── */
+
+.container {
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 1.25rem;
+    background-color: #F5E9EC;
+    border-radius: 24px;
+}
+
+.pageHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.15rem 1.5rem;
+    margin-bottom: 1.5rem;
+    background-color: #FFF9F8;
+    border: 1px solid #EAD7DC;
+    border-radius: 16px;
+    flex-wrap: wrap;
+}
+
+.title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: #292329;
+    letter-spacing: -0.02em;
+}
+
+.backLink {
+    color: #B82035;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    padding: 0.45rem 0.95rem;
+    border-radius: 999px;
+    background-color: #FFFFFF;
+    border: 1px solid #EAD7DC;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.backLink:hover {
+    border-color: #D99AA5;
+    background-color: #F5E9EC;
+}
+
+.formCard {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    border: 1px solid #EAD7DC;
+    padding: 2.25rem;
+    box-shadow: 0 12px 32px rgba(41, 35, 41, 0.05);
+}
+
+.sectionTitle {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #292329;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid #F0DFE4;
+}
+
+.formGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.fullWidth {
+    grid-column: span 2;
+}
+
+.fieldGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.label {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #292329;
+}
+
+.input,
+.select,
+.textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1.5px solid #EAD7DC;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    color: #292329;
+    outline: none;
+    background-color: #FFF9F8;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:hover,
+.select:hover,
+.textarea:hover {
+    border-color: #D99AA5;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+    border-color: #B82035;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(184, 32, 53, 0.1);
+}
+
+.textarea {
+    min-height: 92px;
+    resize: vertical;
+}
+
+.helperSubtext {
+    font-size: 0.84rem;
+    color: #705D63;
+    margin: -0.15rem 0 0.75rem;
+}
+
+.urlRow {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.6rem;
+}
+
+.removeUrlBtn {
+    padding: 0 0.85rem;
+    background: #FFF2F4;
+    color: #B82035;
+    border: 1px solid #E7C8D0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.removeUrlBtn:hover {
+    border-color: #D99AA5;
+    background: #F5E9EC;
+}
+
+.addUrlBtn {
+    background: #FFF9F8;
+    color: #B82035;
+    border: 1.5px dashed #D99AA5;
+    padding: 0.55rem 1.05rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.addUrlBtn:hover {
+    background-color: #F5E9EC;
+    border-color: #B82035;
+}
+
+.fileUploadBlock {
+    border-top: 1px dashed #EAD7DC;
+    padding-top: 0.85rem;
+    margin-top: 0.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.imagePreviewRow {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 0.75rem;
+}
+
+.previewThumb {
+    width: 82px;
+    height: 82px;
+    border-radius: 12px;
+    object-fit: contain;
+    border: 1.5px solid #EAD7DC;
+    background-color: #FFF9F8;
+    padding: 0.25rem;
+}
+
+.submitBtn {
+    padding: 0.95rem 2.15rem;
+    border-radius: 999px;
+    background-color: #B82035;
+    color: #FFFFFF;
+    font-weight: 800;
+    font-size: 0.96rem;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(184, 32, 53, 0.24);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.submitBtn:hover:not(:disabled) {
+    background-color: #9A182A;
+    transform: translateY(-1px);
+}
+
+.submitBtn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.errorMessage {
+    background-color: #FFF2F4;
+    color: #B82035;
+    border: 1px solid #E7C8D0;
+    padding: 0.85rem 1.1rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+}
+
+.successMessage {
+    background-color: #ECFDF5;
+    color: #065F46;
+    border: 1px solid #A7F3D0;
+    padding: 0.85rem 1.1rem;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+}
+
+@media (max-width: 720px) {
+    .container {
+        padding: 0.75rem;
+        border-radius: 16px;
+    }
+
+    .formCard {
+        padding: 1.35rem 1.1rem;
+    }
+
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .fullWidth {
+        grid-column: span 1;
+    }
+}
