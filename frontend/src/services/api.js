@@ -1,7 +1,14 @@
 import axios from "axios";
 
+// Ensure Vite env URL resolves cleanly with `/api` suffix and preserve localhost fallback
+const normalizeApiBaseUrl = (rawUrl) => {
+    const cleaned = (rawUrl || "").trim().replace(/\/+$/, "");
+    if (!cleaned) return "http://localhost:5000/api";
+    return cleaned.endsWith("/api") ? cleaned : `${cleaned}/api`;
+};
+
 const API = axios.create({
-    baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api",
+    baseURL: normalizeApiBaseUrl(import.meta.env.VITE_API_URL),
 });
 
 // Request interceptor to attach JWT token

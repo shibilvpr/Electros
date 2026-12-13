@@ -93,11 +93,25 @@ export const uploadImages = async (req, res) => {
                     images: uploadedImages,
                 });
             } catch (cloudErr) {
-                console.warn("Cloudinary upload failed, falling back to local storage:", cloudErr.message);
+                console.warn("Cloudinary upload failed:", cloudErr.message);
+                if (process.env.VERCEL) {
+                    return res.status(500).json({
+                        success: false,
+                        message: "Cloudinary image upload failed on Vercel serverless. Verify CLOUDINARY_* environment variables.",
+                        error: cloudErr.message,
+                    });
+                }
             }
         }
 
-        // Local disk fallback when Cloudinary is unavailable or unconfigured
+        if (process.env.VERCEL) {
+            return res.status(500).json({
+                success: false,
+                message: "Cloudinary environment variables are missing in Vercel backend settings.",
+            });
+        }
+
+        // Local disk fallback when Cloudinary is unavailable during local development
         const localImages = saveFilesLocally(req, req.files);
         return res.status(200).json({
             success: true,
