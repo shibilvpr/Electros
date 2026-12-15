@@ -535,6 +535,11 @@
         gap: 1.1rem;
         padding-top: 1.5rem;
     }
+
+    .editorialOfferSection::after {
+        right: 0;
+        width: 180px;
+    }
 }
 
 .loadingText {

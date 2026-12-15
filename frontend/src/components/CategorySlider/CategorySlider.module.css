@@ -21,8 +21,15 @@
 }
 
 .cardItem {
-    flex: 0 0 280px;
-    min-width: 280px;
+    flex: 0 0 235px;
+    min-width: 235px;
+}
+
+@media (min-width: 640px) {
+    .cardItem {
+        flex: 0 0 275px;
+        min-width: 275px;
+    }
 }
 
 @media (min-width: 768px) {

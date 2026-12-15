@@ -464,3 +464,26 @@
     transform: translateZ(20px) translateY(-1px);
     box-shadow: 0 6px 16px rgba(42, 56, 43, 0.34);
 }
+
+@media (max-width: 480px) {
+    .imageContainer {
+        height: 205px;
+    }
+
+    .content {
+        padding: 1.1rem 1.1rem 1.15rem;
+    }
+
+    .currentPrice {
+        font-size: 1.25rem;
+    }
+
+    .actionRow {
+        gap: 0.5rem;
+    }
+
+    .viewBtn {
+        padding: 0.65rem 0.5rem;
+        font-size: 0.82rem;
+    }
+}

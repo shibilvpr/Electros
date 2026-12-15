@@ -223,10 +223,20 @@
 }
 
 @media (max-width: 640px) {
+    .footer {
+        padding: 2.75rem 1.25rem 0;
+        margin-top: 2.5rem;
+    }
+
     .container {
         grid-template-columns: 1fr;
         gap: 2rem;
         padding-bottom: 2rem;
+    }
+
+    .newsletterForm {
+        max-width: 100%;
+        width: 100%;
     }
 
     .bottomBar {

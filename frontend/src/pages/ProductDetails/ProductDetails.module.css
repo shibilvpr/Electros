@@ -594,6 +594,17 @@
     }
 }
 
+@media (max-width: 768px) {
+    .productLayout {
+        padding: 1.4rem;
+        gap: 1.75rem;
+    }
+
+    .mainImageContainer {
+        height: 330px;
+    }
+}
+
 @media (max-width: 600px) {
     .container {
         margin: 1.25rem auto 2.5rem auto;
@@ -607,16 +618,42 @@
     }
 
     .mainImageContainer {
-        height: 280px;
+        height: 260px;
         padding: 1rem;
     }
 
+    .navArrow {
+        width: 36px;
+        height: 36px;
+    }
+
+    .prevArrow {
+        left: 8px;
+    }
+
+    .nextArrow {
+        right: 8px;
+    }
+
     .title {
-        font-size: 1.5rem;
+        font-size: 1.45rem;
+    }
+
+    .priceRow {
+        flex-wrap: wrap;
+        gap: 0.6rem;
+    }
+
+    .currentPrice {
+        font-size: 1.55rem;
     }
 
     .thumbnailRow {
         gap: 8px;
+    }
+
+    .metaItem {
+        flex-wrap: wrap;
     }
 
     .purchaseActionRow {

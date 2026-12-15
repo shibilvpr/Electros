@@ -126,6 +126,25 @@
     .mainGrid {
         grid-template-columns: 1fr;
     }
+
+    .stickyPreview {
+        position: static;
+    }
+}
+
+@media (max-width: 640px) {
+    .columnHeader {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .slideCard {
+        padding: 1.05rem;
+    }
+
+    .stickyPreview {
+        padding: 1rem;
+    }
 }
 
 .editorColumn {

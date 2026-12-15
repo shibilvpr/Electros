@@ -99,3 +99,20 @@
     border-color: #F26444;
     box-shadow: 0 4px 16px rgba(242, 100, 68, 0.42);
 }
+
+@media (max-width: 480px) {
+    .card {
+        height: 310px;
+        padding: 1.25rem;
+        border-radius: 18px;
+    }
+
+    .title {
+        font-size: 1.35rem;
+    }
+
+    .subtitle {
+        font-size: 0.84rem;
+        margin-bottom: 0.9rem;
+    }
+}
